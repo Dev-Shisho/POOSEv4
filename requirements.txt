@@ -1,0 +1,6 @@
+cryptography
+reportlab
+openpyxl
+PyMySQL
+requests
+python-dotenv
